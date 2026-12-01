@@ -103,3 +103,9 @@ ArizaTakipMobil/             → .NET MAUI Android uygulaması
 
 **Furkan Baykal** · Yazılım Mühendisi
 GitHub: [@furkantr1923](https://github.com/furkantr1923)
+
+---
+
+## 🔒 Lisans
+
+**© 2026 Furkan Baykal — Tüm hakları saklıdır.** Kaynak kod yalnızca incelenmek üzere görünür durumdadır; yazılı izin olmadan kopyalanması, dağıtılması veya kullanılması yasaktır ([LICENSE](LICENSE)).
